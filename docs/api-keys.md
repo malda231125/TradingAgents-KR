@@ -35,11 +35,11 @@ Notes:
 - Public examples should stay read-only and avoid account/order flows.
 - Do not commit account numbers, live-trading credentials, or token cache files.
 
-### Naver Developers / Search API
+### NAVER API HUB / News Search
 
 Purpose:
 
-- Korean domestic news through Naver Search / News APIs
+- Korean domestic news through NAVER API HUB Search > News
 
 Environment variables:
 
@@ -50,14 +50,14 @@ NAVER_CLIENT_SECRET=
 
 Official links:
 
-- Naver Developers: <https://developers.naver.com/main/>
-- News Search API docs: <https://developers.naver.com/docs/serviceapi/search/news/news.md>
-- Application registration: <https://developers.naver.com/apps/#/register>
+- NAVER API HUB setup and credential issuance: <https://api.ncloud-docs.com/docs/naver-api-hub-overview>
+- News Search API docs: <https://api.ncloud-docs.com/docs/naver-api-hub-search-news>
 
 Notes:
 
-- Register an application and enable Search API access.
-- Respect Naver API rate limits and terms.
+- Register a NAVER API HUB application and enable Search > News.
+- Keep using the environment variable names above; the client sends the values with the API HUB gateway headers.
+- Respect NAVER API HUB rate limits and terms.
 
 ## Strongly recommended
 

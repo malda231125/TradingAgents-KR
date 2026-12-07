@@ -35,11 +35,11 @@ KIS_APP_SECRET=
 - 공개 예시는 읽기 전용 데이터 흐름 위주로 구성하세요.
 - 계좌번호, 실거래 credential, token cache 파일은 절대 커밋하지 마세요.
 
-### Naver Developers / Search API
+### NAVER API HUB / 뉴스 검색
 
 용도:
 
-- 네이버 검색/뉴스 API 기반 국내 한국어 뉴스 수집
+- NAVER API HUB의 검색 > 뉴스 API 기반 국내 한국어 뉴스 수집
 
 환경 변수:
 
@@ -50,14 +50,14 @@ NAVER_CLIENT_SECRET=
 
 공식 링크:
 
-- Naver Developers: <https://developers.naver.com/main/>
-- 뉴스 검색 API 문서: <https://developers.naver.com/docs/serviceapi/search/news/news.md>
-- 애플리케이션 등록: <https://developers.naver.com/apps/#/register>
+- NAVER API HUB 설정 및 인증 정보 발급: <https://api.ncloud-docs.com/docs/naver-api-hub-overview>
+- 뉴스 검색 API 문서: <https://api.ncloud-docs.com/docs/naver-api-hub-search-news>
 
 주의사항:
 
-- 애플리케이션을 등록하고 Search API 권한을 활성화해야 합니다.
-- Naver API 호출 제한과 이용약관을 지켜야 합니다.
+- NAVER API HUB 애플리케이션을 등록하고 검색 > 뉴스를 활성화해야 합니다.
+- 환경 변수 이름은 그대로 사용하며, 클라이언트가 값을 API HUB 게이트웨이 헤더로 전송합니다.
+- NAVER API HUB 호출 제한과 이용약관을 지켜야 합니다.
 
 ## ✅ 강력 권장
 

@@ -129,7 +129,10 @@ class TestNaverNewsModule(unittest.TestCase):
 
     @patch("tradingagents.dataflows.naver_news.requests.get")
     def test_search_naver_news_success(self, mock_get):
-        from tradingagents.dataflows.naver_news import _search_naver_news
+        from tradingagents.dataflows.naver_news import (
+            NAVER_NEWS_API_URL,
+            _search_naver_news,
+        )
 
         mock_response = MagicMock()
         mock_response.status_code = 200
@@ -146,7 +149,20 @@ class TestNaverNewsModule(unittest.TestCase):
         }):
             result = _search_naver_news("삼성전자")
             self.assertEqual(result["total"], 1)
-            mock_get.assert_called_once()
+            mock_get.assert_called_once_with(
+                NAVER_NEWS_API_URL,
+                headers={
+                    "X-NCP-APIGW-API-KEY-ID": "id",
+                    "X-NCP-APIGW-API-KEY": "secret",
+                },
+                params={
+                    "query": "삼성전자",
+                    "display": 10,
+                    "start": 1,
+                    "sort": "date",
+                },
+                timeout=10,
+            )
 
 
 class TestKisVendorInMethods(unittest.TestCase):

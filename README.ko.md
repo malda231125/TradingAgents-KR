@@ -240,7 +240,7 @@ CLI 설치에는 Node.js/npm이 필요합니다. 계정 로그인은 사용자 �
 
 - **Claude Code 또는 Codex CLI**: 로그인된 구독형 CLI runtime
 - **KIS API key**: 국내 가격, OHLCV, 기술지표, 재무/시장 데이터
-- **Naver Developers key**: 국내 뉴스 검색
+- **NAVER API HUB key**: 국내 뉴스 검색
 - **DART API key**: 공시, 기업 식별자, 이벤트 맥락
 - **ECOS API key**: 한국은행 거시 데이터
 
@@ -267,7 +267,7 @@ API key는 한 번만 발급해 `.env`에 넣으면 됩니다. 발급 링크는 
 | 키 | 용도 | 필요 여부 | 발급 링크 |
 |---|---|---:|---|
 | `KIS_APP_KEY`, `KIS_APP_SECRET` | 국내 가격/OHLCV/지표/재무 데이터 | 권장 | [KIS Developers](https://apiportal.koreainvestment.com/) |
-| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 국내 뉴스 검색 | 권장 | [Naver Developers](https://developers.naver.com/apps/#/register) |
+| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 국내 뉴스 검색 | 권장 | [NAVER API HUB](https://api.ncloud-docs.com/docs/naver-api-hub-overview) |
 | `DART_API_KEY` | 공시/기업 식별/이벤트 맥락 | 권장 | [OpenDART](https://opendart.fss.or.kr/) |
 | `ECOS_API_KEY` | 한국 매크로 통계 | 권장 | [ECOS Open API](https://ecos.bok.or.kr/api/) |
 | `FRED_API_KEY` | 글로벌 매크로 보조 지표 | 선택 | [FRED API](https://fred.stlouisfed.org/docs/api/api_key.html) |

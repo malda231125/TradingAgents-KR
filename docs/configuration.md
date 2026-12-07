@@ -65,9 +65,10 @@ KIS_APP_SECRET=
 
 Keep account identifiers private. Public examples should not include real account values.
 
-### Naver News API
+### NAVER API HUB News Search
 
-Used for Korean domestic news coverage.
+Used for Korean domestic news coverage. Register a NAVER API HUB application
+with Search > News enabled.
 
 ```bash
 NAVER_CLIENT_ID=

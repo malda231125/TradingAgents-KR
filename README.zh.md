@@ -250,7 +250,7 @@ claude
 
 - **Claude Code 或 Codex CLI**：已登录的订阅型 CLI runtime
 - **KIS API key**：韩国价格、OHLCV、技术指标、财务/市场数据
-- **Naver Developers key**：韩国本地新闻搜索
+- **NAVER API HUB key**：韩国本地新闻搜索
 - **DART API key**：公告、公司标识符、事件上下文
 - **ECOS API key**：韩国银行宏观数据
 
@@ -270,7 +270,7 @@ API key 只需要填写到 `.env` 一次。发放链接见下方 [API Key](#api-
 | Key | 用途 | 是否必需 | 获取链接 |
 |---|---|---:|---|
 | `KIS_APP_KEY`, `KIS_APP_SECRET` | 韩国价格/OHLCV/指标/市场数据 | 推荐 | [KIS Developers](https://apiportal.koreainvestment.com/) |
-| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 韩国本地新闻搜索 | 推荐 | [Naver Developers](https://developers.naver.com/apps/#/register) |
+| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 韩国本地新闻搜索 | 推荐 | [NAVER API HUB](https://api.ncloud-docs.com/docs/naver-api-hub-overview) |
 | `DART_API_KEY` | 公告、公司标识符、事件上下文 | 推荐 | [OpenDART](https://opendart.fss.or.kr/) |
 | `ECOS_API_KEY` | 韩国宏观经济统计 | 推荐 | [ECOS Open API](https://ecos.bok.or.kr/api/) |
 | `FRED_API_KEY` | 全球宏观补充指标 | 可选 | [FRED API](https://fred.stlouisfed.org/docs/api/api_key.html) |

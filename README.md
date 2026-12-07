@@ -252,7 +252,7 @@ Let Claude Code or Codex handle the installation. You mainly need to prepare:
 
 - **Claude Code or Codex CLI**: authenticated subscription-based CLI runtime
 - **KIS API key**: Korean prices, OHLCV, indicators, fundamentals and market data
-- **Naver Developers key**: Korean domestic news search
+- **NAVER API HUB key**: Korean domestic news search
 - **DART API key**: disclosures, corporate identifiers and event context
 - **ECOS API key**: Bank of Korea macro data
 
@@ -272,7 +272,7 @@ See also:
 | Key | Used for | Required? | Get it |
 |---|---|---:|---|
 | `KIS_APP_KEY`, `KIS_APP_SECRET` | Korean price/OHLCV/indicator/market data | Recommended | [KIS Developers](https://apiportal.koreainvestment.com/) |
-| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | Korean domestic news search | Recommended | [Naver Developers](https://developers.naver.com/apps/#/register) |
+| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | Korean domestic news search | Recommended | [NAVER API HUB](https://api.ncloud-docs.com/docs/naver-api-hub-overview) |
 | `DART_API_KEY` | Disclosures, company identifiers, event context | Recommended | [OpenDART](https://opendart.fss.or.kr/) |
 | `ECOS_API_KEY` | Korean macroeconomic statistics | Recommended | [ECOS Open API](https://ecos.bok.or.kr/api/) |
 | `FRED_API_KEY` | Supplemental global macro indicators | Optional | [FRED API](https://fred.stlouisfed.org/docs/api/api_key.html) |
