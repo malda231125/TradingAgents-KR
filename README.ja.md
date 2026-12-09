@@ -252,7 +252,7 @@ CLI のインストールには Node.js/npm が必要です。アカウントの
 
 - **Claude Code または Codex CLI**: 認証済みのサブスクリプションベース CLI ランタイム
 - **KIS API キー**: 韓国株の価格、OHLCV、指標、ファンダメンタルズ、市場データ
-- **Naver Developers キー**: 韓国の国内ニュース検索
+- **NAVER API HUB キー**: 韓国の国内ニュース検索
 - **DART API キー**: 開示情報、企業識別子、イベント文脈
 - **ECOS API キー**: 韓国銀行のマクロデータ
 
@@ -272,7 +272,7 @@ CLI のインストールには Node.js/npm が必要です。アカウントの
 | キー | 用途 | 必須? | 取得先 |
 |---|---|---:|---|
 | `KIS_APP_KEY`, `KIS_APP_SECRET` | 韓国株の価格/OHLCV/指標/市場データ | 推奨 | [KIS Developers](https://apiportal.koreainvestment.com/) |
-| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 韓国の国内ニュース検索 | 推奨 | [Naver Developers](https://developers.naver.com/apps/#/register) |
+| `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` | 韓国の国内ニュース検索 | 推奨 | [NAVER API HUB](https://api.ncloud-docs.com/docs/naver-api-hub-overview) |
 | `DART_API_KEY` | 開示情報、企業識別子、イベント文脈 | 推奨 | [OpenDART](https://opendart.fss.or.kr/) |
 | `ECOS_API_KEY` | 韓国のマクロ経済統計 | 推奨 | [ECOS Open API](https://ecos.bok.or.kr/api/) |
 | `FRED_API_KEY` | 補助的なグローバルマクロ指標 | 任意 | [FRED API](https://fred.stlouisfed.org/docs/api/api_key.html) |

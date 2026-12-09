@@ -25,7 +25,7 @@ API_KEY_GUIDES = {
     },
     "Naver News": {
         "env": ("NAVER_CLIENT_ID", "NAVER_CLIENT_SECRET"),
-        "link": "https://developers.naver.com/apps/#/register",
+        "link": "https://api.ncloud-docs.com/docs/naver-api-hub-overview",
     },
     "DART": {
         "env": ("DART_API_KEY",),

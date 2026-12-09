@@ -1,9 +1,10 @@
-"""Naver News Search API integration for TradingAgents Korea.
+"""NAVER API HUB news search integration for TradingAgents Korea.
 
-Uses the Naver Open API (non-login type) to search Korean news articles.
-Requires NAVER_CLIENT_ID and NAVER_CLIENT_SECRET environment variables.
+Requires NAVER_CLIENT_ID and NAVER_CLIENT_SECRET environment variables. These
+names are retained for compatibility, but their values must be credentials from
+a NAVER API HUB application with Search > News enabled.
 
-API reference: https://developers.naver.com/docs/serviceapi/search/news/news.md
+API reference: https://api.ncloud-docs.com/docs/naver-api-hub-search-news
 Rate limit: 25,000 calls/day
 """
 
@@ -17,7 +18,7 @@ import requests
 
 logger = logging.getLogger(__name__)
 
-NAVER_NEWS_API_URL = "https://openapi.naver.com/v1/search/news.json"
+NAVER_NEWS_API_URL = "https://naverapihub.apigw.ntruss.com/search/v1/news"
 
 
 def _get_naver_credentials():
@@ -61,8 +62,8 @@ def _search_naver_news(
         )
 
     headers = {
-        "X-Naver-Client-Id": client_id,
-        "X-Naver-Client-Secret": client_secret,
+        "X-NCP-APIGW-API-KEY-ID": client_id,
+        "X-NCP-APIGW-API-KEY": client_secret,
     }
     params = {
         "query": query,

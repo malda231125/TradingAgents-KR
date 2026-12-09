@@ -65,9 +65,10 @@ KIS_APP_SECRET=
 
 계좌 식별자는 private하게 관리하세요. 공개 예시에 실제 계좌값을 넣으면 안 됩니다.
 
-### Naver News API
+### NAVER API HUB 뉴스 검색
 
-국내 한국어 뉴스 수집에 사용합니다.
+국내 한국어 뉴스 수집에 사용합니다. NAVER API HUB 애플리케이션에서
+검색 > 뉴스를 활성화하세요.
 
 ```bash
 NAVER_CLIENT_ID=
